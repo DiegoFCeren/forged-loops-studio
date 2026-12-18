@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T15:21:23.919Z",
+  "updatedAt": "2026-12-18T23:26:38.135Z",
   "data": [
     {
       "placeId": "6335988339",
       "universeId": 2343631272,
       "name": "Surgery Simulator [BETA]",
       "playing": 0,
-      "visits": 12894,
+      "visits": 12897,
       "thumbnail": "https://tr.rbxcdn.com/180DAY-52326522774efe0d7cfdb94e46534678/512/512/Image/Png/noFilter",
-      "likePercent": 58
+      "likePercent": 57
     }
   ]
 }
